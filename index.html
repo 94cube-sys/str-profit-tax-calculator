@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STR Profit, Schedule E &amp; Depreciation Calculator (Free)</title>
+<meta name="description" content="Free calculator for US Airbnb &amp; VRBO hosts: enter nightly rate, nights, platform fees, operating costs and purchase price to get net cash flow, cap rate, Schedule E taxable income, 27.5-year depreciation and the 14-day / 10% home-use test — instantly in your browser.">
+<meta name="keywords" content="short term rental calculator, airbnb tax calculator, schedule e calculator, str depreciation calculator, rental property cap rate calculator, airbnb profit calculator, vrbo tax estimator, 14 day rule airbnb, rental income tax calculator, airbnb host cash flow">
+<meta name="author" content="RentalLens">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="0ZtyzhrGKpnXoE-4vBDPUL9AB4nOeaM6bCjTJY8B-jw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070c17" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://94cube-sys.github.io/str-profit-tax-calculator/">
+<meta property="og:url" content="https://94cube-sys.github.io/str-profit-tax-calculator/">
+<meta property="og:image" content="https://94cube-sys.github.io/str-profit-tax-calculator/preview.png">
+<meta property="og:site_name" content="RentalLens">
+<meta property="og:type" content="website">
+<meta property="og:title" content="STR Profit, Schedule E &amp; Depreciation Calculator — Free">
+<meta property="og:description" content="What does your Airbnb/VRBO really earn after fees, costs, mortgage and depreciation? Net cash flow, cap rate, Schedule E taxable income and the 14-day / 10% home test — free, instant, private.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://94cube-sys.github.io/str-profit-tax-calculator/preview.png">
+<meta name="twitter:title" content="STR Profit, Schedule E &amp; Depreciation Calculator (Free)">
+<meta name="twitter:description" content="Net cash flow, cap rate, Schedule E taxable income, 27.5-year depreciation and the 14-day / 10% personal-use test for US short-term rentals. No signup.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d9488'/%3E%3Cstop offset='1' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='27' font-weight='800' text-anchor='middle' fill='%23fff'%3ERL%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "STR Profit, Schedule E & Depreciation Calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Free calculator for US Airbnb and VRBO short-term rental hosts: estimates net cash flow, cap rate, Schedule E taxable income, 27.5-year building depreciation, 5-year FF&E depreciation and the 14-day / 10% personal-use home test as you type.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Nightly rate (ADR), occupied nights, average stay, cleaning fees and platform fees",
+    "Mortgage interest, property taxes, insurance, utilities, repairs and software costs",
+    "27.5-year straight-line building depreciation (mid-month convention) and 5-year FF&E or 100% bonus",
+    "14-day / 10% personal-use test, day allocation and §280A(g) exclusion",
+    "Net cash flow, NOI, cap rate, Schedule E taxable income and depreciation summary",
+    "Shareable link and light / dark theme"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How is net cash flow calculated?","acceptedAnswer":{"@type":"Answer","text":"Gross booking revenue = nightly rate × occupied nights + cleaning fees × stays (stays = nights ÷ average stay length). Subtract platform fees, turnover cleaning & supplies, property taxes, insurance, utilities, repairs, software/marketing and mortgage interest, then subtract mortgage principal paid. Mortgage principal is cash out but not deductible; depreciation is deductible but not cash."}},
+    {"@type":"Question","name":"What is the cap rate in this calculator?","acceptedAnswer":{"@type":"Answer","text":"Cap rate = Net Operating Income (NOI) ÷ all-in cost (purchase price + closing costs & improvements). NOI = gross booking revenue − platform fees − turnover cleaning & supplies − operating costs excluding mortgage interest and principal."}},
+    {"@type":"Question","name":"How is the Schedule E taxable income estimated?","acceptedAnswer":{"@type":"Answer","text":"Line 3 rents (gross booking revenue) minus operating expenses including mortgage interest and property taxes, minus depreciation. If the unit is not used as a home, all rental expenses are deducted in full; any loss may be limited by the passive activity loss rules."}},
+    {"@type":"Question","name":"What is the 14-day / 10% rule for a short-term rental?","acceptedAnswer":{"@type":"Answer","text":"You use a dwelling unit as a residence if your personal use exceeds the greater of 14 days or 10% of the days you rented it at fair rent. Over the limit, the unit is treated as a home: expenses are allocated by days (rental days ÷ total use days) and deductible only up to rental income, in order — taxes & interest, operating costs, depreciation. The excess carries forward. At or under the limit, the unit is not treated as a home and rental expenses stay fully deductible."}},
+    {"@type":"Question","name":"What if I rent my property for fewer than 15 days?","acceptedAnswer":{"@type":"Answer","text":"If the unit is also used as a home (personal use above the 14-day / 10% limit) and rented for fewer than 15 days, IRC §280A(g) leaves the rent off Schedule E and no rental expenses are deductible. Mortgage interest and property taxes may still be deductible as itemized expenses."}},
+    {"@type":"Question","name":"How is depreciation calculated?","acceptedAnswer":{"@type":"Answer","text":"Residential rental building basis (purchase price minus land, plus closing costs & improvements) is depreciated straight-line over 27.5 years with the mid-month convention: a full year is basis ÷ 27.5; a property placed in service in month m of the year gets basis ÷ 27.5 × (12 − m + 0.5) ÷ 12. Furniture & equipment (5-year property) uses 20% in Year 1 under the half-year convention, or 100% bonus depreciation for property placed in service after January 19, 2025."}},
+    {"@type":"Question","name":"Does this calculator include sale and depreciation recapture?","acceptedAnswer":{"@type":"Answer","text":"No. The free calculator covers one operating year. Depreciation recapture on sale — unrecaptured §1250 gain taxed at up to 25%, §1245 recapture and Form 4797 — is covered in the Pro workbook's Sale & Recapture tab."}},
+    {"@type":"Question","name":"Does it include the 1099-K or mileage tests?","acceptedAnswer":{"@type":"Answer","text":"No. The Pro workbook reconciles each platform against the $20,000 / 200-transaction 1099-K threshold (payment-card payments are reported at any amount) and includes a 60-row mileage log using the 2026 rate of 72.5¢ per mile (Jan–Jun) and 76¢ (Jul–Dec)."}},
+    {"@type":"Question","name":"Is this tax or financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is an estimating tool based on common US federal rules for tax year 2026. State taxes, cost segregation studies, passive activity limitations and your own facts can change the result — confirm with a CPA or tax professional before filing."}},
+    {"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself."}},
+    {"@type":"Question","name":"Is there a spreadsheet version for my whole portfolio?","acceptedAnswer":{"@type":"Answer","text":"Yes. The US Short-Term Rental (Airbnb/VRBO) 2027 Tax & Profit Workbook is a $24 Excel + Google Sheets workbook with 9 tabs for up to 5 listings: Dashboard, Listings, Bookings, Monthly P&L, Operating Expenses, Schedule E, Depreciation, Sale & Recapture, and 1099-K & Mileage. Launch code STR2027 takes 25% off ($18)."}}
+  ]
+}
+</script>
+<style>
+/* ============ Design tokens ============ */
+:root{
+  --bg:#f3f5fb; --surface:#ffffff; --surface-2:#f8fafe; --surface-3:#eef2f9;
+  --text:#0b1424; --text-2:#37445e; --muted:#67748e;
+  --border:#e1e7f1; --border-strong:#c8d1e2;
+  --accent:#0d9488; --accent-2:#4f46e5; --accent-soft:rgba(13,148,136,.10);
+  --good:#047857; --good-soft:rgba(5,150,105,.10);
+  --warn:#b45309; --warn-soft:rgba(217,119,6,.12);
+  --bad:#b91c1c; --bad-soft:rgba(220,38,38,.10);
+  --a:#0d9488; --a-soft:rgba(13,148,136,.12);
+  --b:#4f46e5; --b-soft:rgba(79,70,229,.12);
+  --c:#c2410c; --c-soft:rgba(194,65,12,.12);
+  --d:#7c3aed; --d-soft:rgba(124,58,237,.12);
+  --track:#e9edf6;
+  --shadow: 0 1px 2px rgba(15,23,42,.04), 0 18px 42px -22px rgba(15,23,42,.22);
+  --shadow-sm: 0 1px 2px rgba(15,23,42,.05);
+  --grad: linear-gradient(120deg,#0d9488 0%, #0891b2 48%, #4f46e5 100%);
+  --glow-1: rgba(13,148,136,.12); --glow-2: rgba(79,70,229,.10);
+  --radius: 20px;
+}
+@media (prefers-color-scheme: dark){
+  :root[data-theme="auto"]{
+    --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+    --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+    --border:#1d2a44; --border-strong:#2c3d60;
+    --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+    --good:#34d399; --good-soft:rgba(52,211,153,.12);
+    --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+    --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+    --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+    --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+    --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+    --d:#c084fc; --d-soft:rgba(192,132,252,.15);
+    --track:#1a2742;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+    --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+    --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+  --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+  --border:#1d2a44; --border-strong:#2c3d60;
+  --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+  --good:#34d399; --good-soft:rgba(52,211,153,.12);
+  --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+  --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+  --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+  --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+  --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+  --d:#c084fc; --d-soft:rgba(192,132,252,.15);
+  --track:#1a2742;
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+  --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+}
+
+/* ============ Base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; min-height:100vh; color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic","DejaVu Sans",sans-serif;
+  font-size:15.5px; line-height:1.55;
+  background:
+    radial-gradient(1100px 560px at 88% -8%, var(--glow-1), transparent 62%),
+    radial-gradient(900px 520px at -8% 4%, var(--glow-2), transparent 60%),
+    var(--bg);
+  transition: background-color .2s ease, color .2s ease;
+}
+a{color:var(--accent-2); text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit; color:inherit}
+input,select{font:inherit; color:var(--text)}
+.wrap{width:min(1180px, 100% - 32px); margin-inline:auto}
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky; top:0; z-index:30;
+  background:color-mix(in srgb, var(--bg) 86%, transparent);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.header-in{display:flex; align-items:center; justify-content:space-between; gap:14px; height:62px}
+.brand{display:flex; align-items:center; gap:10px; color:var(--text); font-weight:800; letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.brand-mark{width:32px; height:32px; border-radius:9px; background:var(--grad); display:grid; place-items:center; color:#fff; font-size:12.5px; font-weight:900; letter-spacing:.01em; box-shadow:var(--shadow-sm)}
+.brand-name{font-size:17px}
+.brand-sub{font-size:12px; font-weight:600; color:var(--muted); margin-left:2px; display:none}
+@media (min-width:600px){ .brand-sub{display:inline} }
+.nav{display:flex; align-items:center; gap:6px}
+.nav a{color:var(--text-2); font-weight:600; font-size:13.5px; padding:8px 10px; border-radius:9px}
+.nav a:hover{background:var(--surface-3); text-decoration:none}
+.nav a.nav-cta{background:var(--text); color:var(--bg); padding:8px 13px}
+.nav a.nav-cta:hover{opacity:.9}
+@media (max-width:720px){ .nav a.hide-sm{display:none} .brand-name{font-size:15.5px} }
+.theme-btn{
+  width:38px; height:38px; border-radius:10px; border:1px solid var(--border);
+  background:var(--surface); cursor:pointer; display:grid; place-items:center; font-size:16px;
+  box-shadow:var(--shadow-sm);
+}
+.theme-btn:hover{border-color:var(--border-strong)}
+
+/* ============ Hero ============ */
+.hero{padding:54px 0 20px; text-align:center; position:relative}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px; font-size:11.5px; font-weight:800; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--accent); background:var(--accent-soft);
+  padding:7px 13px; border-radius:999px;
+}
+.hero h1{font-size:clamp(31px, 5vw, 54px); line-height:1.07; letter-spacing:-.035em; margin:18px auto 14px; max-width:920px; font-weight:850}
+.grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero .lede{max-width:760px; margin:0 auto; color:var(--text-2); font-size:clamp(15px, 2vw, 18px)}
+.hero-chips{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:22px auto 0}
+.hero-chip{
+  display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; color:var(--text-2);
+  background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:7px 13px; box-shadow:var(--shadow-sm);
+}
+
+/* ============ Sections ============ */
+main{padding-bottom:40px}
+section.block{padding:30px 0 6px}
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:16px}
+.sec-head h2{font-size:clamp(22px, 3vw, 30px); letter-spacing:-.025em; margin:0; font-weight:820}
+.sec-head p{margin:4px 0 0; color:var(--muted); font-size:14px}
+.toolbar{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  border:1px solid var(--border); background:var(--surface); color:var(--text-2);
+  padding:9px 14px; border-radius:11px; font-size:13px; font-weight:700; cursor:pointer; box-shadow:var(--shadow-sm);
+  transition:border-color .15s ease, transform .05s ease;
+}
+.btn:hover{border-color:var(--border-strong)}
+.btn:active{transform:translateY(1px)}
+
+/* ============ Calculator cards ============ */
+.calc-grid{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:18px; align-items:start}
+.calc-grid .c-rev{order:1}
+.calc-grid .c-personal{order:2}
+.calc-grid .c-costs{order:3}
+.calc-grid .c-basis{order:4}
+@media (max-width:920px){ .calc-grid{grid-template-columns:1fr} .calc-grid .c-rev{order:1} .calc-grid .c-costs{order:2} .calc-grid .c-basis{order:3} .calc-grid .c-personal{order:4} }
+.card{
+  background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  box-shadow:var(--shadow); overflow:hidden; position:relative; padding:0 0 10px; min-width:0;
+}
+.card::before{content:""; display:block; height:5px; background:var(--oa)}
+.card[data-accent="a"]{--oa:var(--a); --oa-soft:var(--a-soft)}
+.card[data-accent="b"]{--oa:var(--b); --oa-soft:var(--b-soft)}
+.card[data-accent="c"]{--oa:var(--c); --oa-soft:var(--c-soft)}
+.card[data-accent="d"]{--oa:var(--d); --oa-soft:var(--d-soft)}
+.card-head{display:flex; align-items:center; gap:10px; padding:16px 18px 6px; flex-wrap:wrap}
+.badge{
+  display:inline-grid; place-items:center; min-width:26px; height:26px; padding:0 7px; border-radius:8px;
+  font-size:12.5px; font-weight:900; letter-spacing:.02em; color:#fff; background:var(--oa, var(--accent));
+}
+.card-title{margin:0; font-size:17px; font-weight:800; letter-spacing:-.02em}
+.card-note{padding:0 18px 4px; margin:0; font-size:12.5px; color:var(--muted)}
+.fields{padding-top:4px}
+.field{display:block; padding:7px 18px 4px}
+.field-top{display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:5px}
+.field-label{font-size:13px; font-weight:700; color:var(--text-2)}
+.field-unit{font-size:11px; color:var(--muted); white-space:nowrap}
+.field-hint{margin:4px 0 0; font-size:11px; color:var(--muted)}
+.input-wrap{display:flex; align-items:center; border:1px solid var(--border); background:var(--surface-2); border-radius:11px; transition:border-color .12s ease, box-shadow .12s ease; min-width:0}
+.input-wrap:focus-within{border-color:var(--oa, var(--accent)); box-shadow:0 0 0 3px var(--oa-soft, var(--accent-soft))}
+.input-wrap input{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px; font-size:15.5px;
+  font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.01em;
+}
+.input-wrap.select-wrap{padding:0}
+.input-wrap select{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px;
+  font-size:13.5px; font-weight:700; cursor:pointer; appearance:none; -webkit-appearance:none;
+  background-image:linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:calc(100% - 16px) 50%, calc(100% - 11px) 50%;
+  background-size:5px 5px, 5px 5px; background-repeat:no-repeat; padding-right:28px;
+}
+.input-wrap.has-pre input{padding-left:2px}
+.input-wrap.has-suf input{padding-right:2px}
+.adorn{font-size:12px; font-weight:700; color:var(--muted); white-space:nowrap}
+.adorn.pre{padding-left:11px}
+.adorn.suf{padding-right:11px}
+.mini-grid{display:grid; grid-template-columns:1fr 1fr; gap:0}
+@media (max-width:420px){ .mini-grid{grid-template-columns:1fr} }
+.mini-grid .field:first-child{padding-right:9px}
+.mini-grid .field:last-child{padding-left:9px}
+@media (max-width:420px){ .mini-grid .field:first-child, .mini-grid .field:last-child{padding-left:18px; padding-right:18px} }
+
+/* ============ Home-test box (inside card D) ============ */
+.test-box{margin:12px 18px 6px; border:1px solid var(--border); background:var(--surface-2); border-radius:14px; padding:12px 14px}
+.tb-top{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+.tb-pill{display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 9px; background:var(--good-soft); color:var(--good)}
+.test-box.warn .tb-pill{background:var(--warn-soft); color:var(--warn)}
+.test-box.bad .tb-pill{background:var(--bad-soft); color:var(--bad)}
+.tb-limit{font-size:11.5px; color:var(--muted); font-weight:600}
+.tb-big{font-size:15px; font-weight:800; letter-spacing:-.01em}
+.tb-sub{font-size:12px; color:var(--muted); margin-top:2px}
+.tb-grid{display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border)}
+.tb-cell span{display:block; font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.tb-cell b{font-size:13.5px; font-weight:800; font-variant-numeric:tabular-nums}
+.card-hint{padding:8px 18px 4px; margin:0; font-size:11.5px; color:var(--muted); line-height:1.5}
+.card-hint code{background:var(--surface-3); border:1px solid var(--border); border-radius:5px; padding:1px 4px; font-size:11px}
+
+/* ============ Results ============ */
+#results{padding-top:36px}
+.banner{
+  display:flex; align-items:flex-start; gap:10px; border-radius:14px; padding:12px 15px; margin-bottom:14px;
+  font-size:13.5px; font-weight:600; border:1px solid transparent; line-height:1.5;
+}
+.banner .bn-ico{font-size:15px; line-height:1.3; flex:none}
+.banner.good{background:var(--good-soft); color:var(--good); border-color:color-mix(in srgb, var(--good) 25%, transparent)}
+.banner.warn{background:var(--warn-soft); color:var(--warn); border-color:color-mix(in srgb, var(--warn) 25%, transparent)}
+.banner.bad{background:var(--bad-soft); color:var(--bad); border-color:color-mix(in srgb, var(--bad) 25%, transparent)}
+.banner b{font-weight:800}
+
+.kpi-grid{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:14px; margin-bottom:16px}
+@media (max-width:980px){ .kpi-grid{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+@media (max-width:520px){ .kpi-grid{grid-template-columns:1fr} }
+.kpi-card{
+  background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 17px; box-shadow:var(--shadow-sm);
+  position:relative; overflow:hidden; min-width:0;
+}
+.kpi-card::after{content:""; position:absolute; inset:auto -30px -40px auto; width:120px; height:120px; border-radius:50%; background:var(--accent-soft); filter:blur(8px); pointer-events:none}
+.kpi-label{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.kpi-value{font-size:clamp(25px, 3vw, 33px); font-weight:850; letter-spacing:-.03em; margin-top:6px; font-variant-numeric:tabular-nums; line-height:1.1}
+.kpi-value.neg{color:var(--bad)}
+.kpi-value.pos{color:var(--good)}
+.kpi-sub{font-size:12.5px; color:var(--muted); margin-top:4px}
+
+.split{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; margin-bottom:16px; align-items:start}
+@media (max-width:920px){ .split{grid-template-columns:1fr} }
+.panel{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:17px 18px; box-shadow:var(--shadow-sm); min-width:0}
+.panel h3{margin:0 0 4px; font-size:16.5px; letter-spacing:-.01em}
+.panel .p-sub{margin:0 0 10px; font-size:12px; color:var(--muted)}
+.panel h4{margin:16px 0 2px; padding-top:14px; border-top:1px solid var(--border); font-size:13.5px; letter-spacing:-.005em}
+.ledger{margin:0; display:grid; gap:0}
+.l-row{display:flex; justify-content:space-between; align-items:baseline; gap:14px; padding:7px 0; border-bottom:1px dashed var(--border)}
+.l-row:last-child{border-bottom:none}
+.l-row dt{font-size:13px; color:var(--text-2); font-weight:600; min-width:0}
+.l-sub{display:block; font-size:11px; color:var(--muted); font-weight:500; margin-top:1px}
+.l-row dd{margin:0; font-size:13.5px; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap; letter-spacing:-.01em}
+.l-row neg dd{color:var(--bad)}
+.l-row.neg dd{color:var(--bad)}
+.l-row.pos dd{color:var(--good)}
+.l-row.sub-row{background:transparent; padding:5px 0}
+.l-row.sub-row dt{font-weight:500; color:var(--muted); font-size:12px}
+.l-row.sub-row dd{font-weight:600; color:var(--muted); font-size:12px}
+.l-row.total{margin-top:6px; padding-top:11px; border-top:2px solid var(--border); border-bottom:none}
+.l-row.total dt{font-size:13.5px; font-weight:800; color:var(--text)}
+.l-row.total dd{font-size:18px; font-weight:850; letter-spacing:-.02em}
+.l-row.hero-row{margin-top:4px; padding:12px 12px; border:none; border-radius:12px; background:var(--accent-soft)}
+.l-row.hero-row dt{font-size:13.5px; font-weight:800; color:var(--text)}
+.l-row.hero-row dd{font-size:20px}
+.l-row.hero-row.neg{background:var(--bad-soft)}
+.l-row.hero-row.neg dd{color:var(--bad)}
+
+/* money flow bar */
+.flow-wrap{margin-top:14px}
+.flow-title{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:8px}
+.flow{display:flex; height:16px; border-radius:999px; overflow:hidden; background:var(--track)}
+.flow-seg{height:100%; width:0; transition:width .25s ease}
+.flow-seg.fees{background:#6366f1}
+.flow-seg.turn{background:#f59e0b}
+.flow-seg.opex{background:#0ea5e9}
+.flow-seg.int{background:#8b5cf6}
+.flow-seg.noi{background:#10b981}
+.flow-legend{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:5px 14px; margin-top:10px}
+@media (max-width:520px){ .flow-legend{grid-template-columns:1fr} }
+.fl-item{display:flex; align-items:center; gap:7px; font-size:12px; color:var(--text-2); min-width:0}
+.fl-item .dot{width:9px; height:9px; border-radius:3px; flex:none}
+.fl-item .dot.fees{background:#6366f1} .fl-item .dot.turn{background:#f59e0b} .fl-item .dot.opex{background:#0ea5e9}
+.fl-item .dot.int{background:#8b5cf6} .fl-item .dot.noi{background:#10b981}
+.fl-item b{margin-left:auto; font-variant-numeric:tabular-nums; font-weight:800; white-space:nowrap}
+.fl-item span.pct{color:var(--muted); font-weight:600; min-width:42px; text-align:right}
+
+.note{
+  font-size:12.5px; color:var(--muted); margin:12px 2px 0; line-height:1.55;
+}
+.note strong{color:var(--text-2)}
+
+/* ============ Pro upsell ============ */
+#pro{padding-top:38px}
+.pro-card{
+  position:relative; overflow:hidden; border-radius:26px; color:#eef3fb;
+  background:
+    radial-gradient(720px 340px at 92% -10%, rgba(45,212,191,.34), transparent 60%),
+    radial-gradient(620px 320px at 0% 110%, rgba(129,140,248,.32), transparent 55%),
+    #0b1730;
+  border:1px solid #1e3355;
+  box-shadow:0 30px 60px -30px rgba(5, 15, 35, .65);
+  padding:34px clamp(20px, 4vw, 44px);
+  display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:28px; align-items:center;
+}
+@media (max-width:900px){ .pro-card{grid-template-columns:1fr; gap:20px} }
+.pro-kicker{display:inline-flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#5eead4; background:rgba(45,212,191,.14); border:1px solid rgba(45,212,191,.3); border-radius:999px; padding:6px 12px}
+.pro-card h2{font-size:clamp(24px, 3.4vw, 38px); letter-spacing:-.03em; line-height:1.1; margin:14px 0 10px; font-weight:850; color:#fff}
+.pro-card p{margin:0; color:#b9c7e2; font-size:14.5px; max-width:620px}
+.pro-tabs{list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px}
+@media (max-width:520px){ .pro-tabs{grid-template-columns:1fr} }
+.pro-tabs li{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:#cdd8ec; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.09); border-radius:11px; padding:8px 10px}
+.pro-tabs b{color:#fff; font-weight:800}
+.pro-tabs span.num{font-size:10.5px; font-weight:900; color:#0b1730; background:#5eead4; border-radius:6px; padding:1px 5px; flex:none}
+.pro-cta{
+  display:inline-flex; align-items:center; gap:9px; margin-top:20px; background:#fff; color:#0b1730; font-weight:850; font-size:15px;
+  padding:14px 20px; border-radius:13px; box-shadow:0 14px 30px -14px rgba(0,0,0,.6); transition:transform .06s ease, box-shadow .15s ease;
+}
+.pro-cta:hover{text-decoration:none; transform:translateY(-1px); box-shadow:0 18px 36px -14px rgba(0,0,0,.7)}
+.pro-cta small{font-weight:700; color:#5b6782; font-size:12px}
+.pro-fine{margin-top:12px !important; font-size:12.5px !important; color:#93a4c4 !important}
+.pro-fine code{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.15); padding:2px 6px; border-radius:6px; color:#fff; font-weight:700}
+.pro-side{position:relative; display:grid; gap:10px}
+.pro-stat{display:flex; justify-content:space-between; align-items:center; gap:12px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:13px; padding:12px 14px}
+.pro-stat span{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:#8fa1c2}
+.pro-stat b{font-size:20px; font-weight:850; letter-spacing:-.02em; color:#fff; font-variant-numeric:tabular-nums}
+.pro-stat em{font-style:normal; font-size:11.5px; color:#6ee7d4; font-weight:700}
+
+/* ============ FAQ / Footer ============ */
+.faq{display:grid; gap:10px; margin-top:10px}
+.faq details{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:0 16px; box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer; list-style:none; padding:14px 0; font-size:14.5px; font-weight:750; display:flex; justify-content:space-between; align-items:center; gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+"; font-size:19px; font-weight:600; color:var(--muted); line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .faq-a{padding:0 0 14px; color:var(--text-2); font-size:13.5px; max-width:88ch}
+.faq .faq-a code{background:var(--surface-3); border:1px solid var(--border); border-radius:5px; padding:1px 4px; font-size:12px}
+.site-footer{border-top:1px solid var(--border); padding:26px 0 46px; color:var(--muted); font-size:12.5px}
+.site-footer .foot-in{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px}
+.site-footer a{color:var(--text-2)}
+.toast{
+  position:fixed; left:50%; bottom:24px; transform:translate(-50%, 16px); opacity:0; pointer-events:none;
+  background:var(--text); color:var(--bg); padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700;
+  box-shadow:var(--shadow); transition:opacity .18s ease, transform .18s ease; z-index:60;
+}
+.toast.show{opacity:1; transform:translate(-50%, 0)}
+
+@media print{
+  .site-header, .toolbar, .theme-btn, #pro, .faq, .site-footer, .toast{display:none !important}
+  body{background:#fff}
+  .card, .kpi-card, .panel{box-shadow:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="RentalLens — STR Profit, Schedule E &amp; Depreciation Calculator">
+      <span class="brand-mark" aria-hidden="true">RL</span>
+      <span class="brand-name">RentalLens</span>
+      <span class="brand-sub">STR Profit, Schedule E &amp; Depreciation Estimator</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#calc">Calculator</a>
+      <a class="hide-sm" href="#results">Results</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="nav-cta" href="#pro">Pro Workbook — $24</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <span class="eyebrow">Free · No signup · 100% in your browser</span>
+      <h1>What does your short-term rental <span class="grad-text">really earn — after tax?</span></h1>
+      <p class="lede">A free 2027 profit, Schedule E and depreciation estimator for US Airbnb &amp; VRBO hosts. Enter your rate, nights, fees, costs and purchase price to see net cash flow, cap rate, estimated taxable income and your 14-day / 10% personal-use test — live, in your browser.</p>
+      <div class="hero-chips" aria-hidden="true">
+        <span class="hero-chip">Occupancy &amp; ADR</span>
+        <span class="hero-chip">RevPAR</span>
+        <span class="hero-chip">Net cash flow</span>
+        <span class="hero-chip">Cap rate</span>
+        <span class="hero-chip">Schedule E</span>
+        <span class="hero-chip">27.5-yr depreciation</span>
+        <span class="hero-chip">§280A home test</span>
+      </div>
+    </section>
+
+    <section class="block" id="calc" aria-labelledby="calcTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="calcTitle">Your rental in numbers</h2>
+          <p>Everything recalculates as you type. The defaults are a sample 1-property cabin — replace them with your own.</p>
+        </div>
+        <div class="toolbar">
+          <button class="btn" id="resetBtn" type="button">↺ Reset to sample</button>
+          <button class="btn" id="shareBtn" type="button">🔗 Copy share link</button>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+          <article class="card c-rev" data-accent="a" aria-labelledby="cardRevenue">
+            <div class="card-head"><span class="badge" aria-hidden="true">$</span><h3 class="card-title" id="cardRevenue">Booking &amp; revenue</h3></div>
+            <p class="card-note">What guests pay and how often the calendar is booked.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Nightly rate (ADR)</span><span class="field-unit">per night</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="adr" type="text" inputmode="decimal" value="265" aria-label="Nightly rate (ADR)" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Occupied nights</span><span class="field-unit">of 365 / yr</span></span>
+                  <span class="input-wrap"><input data-key="nights" type="text" inputmode="decimal" value="200" aria-label="Occupied nights per year" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Average stay length</span><span class="field-unit">nights</span></span>
+                  <span class="input-wrap"><input data-key="stayLen" type="text" inputmode="decimal" value="5" aria-label="Average stay length in nights" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Cleaning fee charged</span><span class="field-unit">per stay</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="cleanFee" type="text" inputmode="decimal" value="125" aria-label="Cleaning fee charged to guest per stay" autocomplete="off"></span></label>
+              </div>
+            </div>
+          </article>
+
+          <article class="card c-basis" data-accent="c" aria-labelledby="cardBasis">
+            <div class="card-head"><span class="badge" aria-hidden="true">🏠</span><h3 class="card-title" id="cardBasis">Purchase &amp; depreciation</h3></div>
+            <p class="card-note">Basis, placed-in-service date and 5-year furniture &amp; equipment.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Purchase price</span><span class="field-unit">all-in</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="price" type="text" inputmode="decimal" value="420000" aria-label="Purchase price" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Land value</span><span class="field-unit">not depreciable</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="land" type="text" inputmode="decimal" value="70000" aria-label="Land value" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Closing costs &amp; improvements</span><span class="field-unit">added to basis</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="closing" type="text" inputmode="decimal" value="20000" aria-label="Closing costs and improvements added to basis" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Placed in service</span><span class="field-unit">mid-month</span></span>
+                  <span class="input-wrap select-wrap"><select data-key="placed" aria-label="Placed in service date">
+                    <option value="prior" selected>Owned before 2026 — full year</option>
+                    <option value="1">January 2026 — 11.5 mo</option>
+                    <option value="2">February 2026 — 10.5 mo</option>
+                    <option value="3">March 2026 — 9.5 mo</option>
+                    <option value="4">April 2026 — 8.5 mo</option>
+                    <option value="5">May 2026 — 7.5 mo</option>
+                    <option value="6">June 2026 — 6.5 mo</option>
+                    <option value="7">July 2026 — 5.5 mo</option>
+                    <option value="8">August 2026 — 4.5 mo</option>
+                    <option value="9">September 2026 — 3.5 mo</option>
+                    <option value="10">October 2026 — 2.5 mo</option>
+                    <option value="11">November 2026 — 1.5 mo</option>
+                    <option value="12">December 2026 — 0.5 mo</option>
+                  </select></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Furniture &amp; equipment</span><span class="field-unit">5-year property</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="ffe" type="text" inputmode="decimal" value="24000" aria-label="Furniture and equipment cost" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">FF&amp;E write-off this year</span><span class="field-unit">pick one</span></span>
+                  <span class="input-wrap select-wrap"><select data-key="ffeMethod" aria-label="Furniture and equipment write-off method">
+                    <option value="macrs1" selected>5-yr MACRS · Year 1 (20%)</option>
+                    <option value="macrs2">5-yr MACRS · Year 2 (32%)</option>
+                    <option value="macrs3">5-yr MACRS · Year 3 (19.2%)</option>
+                    <option value="macrs45">5-yr MACRS · Year 4–5 (11.52%)</option>
+                    <option value="macrs6">5-yr MACRS · Year 6 (5.76%)</option>
+                    <option value="bonus">100% bonus (OBBBA — after Jan 19, 2025)</option>
+                    <option value="none">None this year</option>
+                  </select></span></label>
+              </div>
+              <label class="field"><span class="field-top"><span class="field-label">Mortgage principal paid</span><span class="field-unit">per year · not deductible</span></span>
+                <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="principal" type="text" inputmode="decimal" value="7600" aria-label="Mortgage principal paid per year" autocomplete="off"></span></label>
+            </div>
+          </article>
+
+          <article class="card c-costs" data-accent="b" aria-labelledby="cardCosts">
+            <div class="card-head"><span class="badge" aria-hidden="true">%</span><h3 class="card-title" id="cardCosts">Fees &amp; operating costs</h3></div>
+            <p class="card-note">Platform fees, turnover costs and the bills that run whether or not a guest books.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Platform fee</span><span class="field-unit">% of gross</span></span>
+                  <span class="input-wrap has-suf"><input data-key="platformPct" type="text" inputmode="decimal" value="14.5" aria-label="Platform fee percentage" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Turnover cleaning cost</span><span class="field-unit">per stay</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="cleanCost" type="text" inputmode="decimal" value="85" aria-label="Turnover cleaning cost per stay" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Supplies &amp; restock</span><span class="field-unit">per stay</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="supplies" type="text" inputmode="decimal" value="22" aria-label="Supplies and restock cost per stay" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Mortgage interest</span><span class="field-unit">per year · deductible</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="interest" type="text" inputmode="decimal" value="16800" aria-label="Mortgage interest per year" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Property taxes</span><span class="field-unit">per year · deductible</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="propertyTax" type="text" inputmode="decimal" value="4200" aria-label="Property taxes per year" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Insurance</span><span class="field-unit">per year</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="insurance" type="text" inputmode="decimal" value="2400" aria-label="Insurance per year" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Utilities &amp; internet</span><span class="field-unit">per year</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="utilities" type="text" inputmode="decimal" value="3800" aria-label="Utilities and internet per year" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Repairs &amp; maintenance</span><span class="field-unit">per year</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="repairs" type="text" inputmode="decimal" value="2200" aria-label="Repairs and maintenance per year" autocomplete="off"></span></label>
+              </div>
+              <label class="field"><span class="field-top"><span class="field-label">Software, marketing &amp; misc</span><span class="field-unit">per year</span></span>
+                <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="software" type="text" inputmode="decimal" value="1500" aria-label="Software, marketing and miscellaneous costs per year" autocomplete="off"></span></label>
+            </div>
+          </article>
+
+          <article class="card c-personal" data-accent="d" aria-labelledby="cardPersonal">
+            <div class="card-head"><span class="badge" aria-hidden="true">§</span><h3 class="card-title" id="cardPersonal">Personal use &amp; the 14-day test</h3></div>
+            <p class="card-note">Days you stay there yourself decide whether the IRS treats the unit as a home.</p>
+            <div class="fields">
+              <label class="field"><span class="field-top"><span class="field-label">Personal-use days</span><span class="field-unit">days per year</span></span>
+                <span class="input-wrap"><input data-key="personalDays" type="text" inputmode="decimal" value="0" aria-label="Personal-use days per year" autocomplete="off"></span></label>
+            </div>
+            <div class="test-box" id="testBox">
+              <div class="tb-top"><span class="tb-pill" id="tbPill">Not a home</span><span class="tb-limit" id="tbLimit">20-day limit</span></div>
+              <div class="tb-big" id="tbBig">Personal use 0 of 20 days</div>
+              <div class="tb-sub" id="tbSub">Within the limit — all rental expenses stay fully deductible.</div>
+              <div class="tb-grid">
+                <div class="tb-cell"><span>Rental nights</span><b id="tbRental">200</b></div>
+                <div class="tb-cell"><span>Day allocation</span><b id="tbAlloc">100%</b></div>
+              </div>
+            </div>
+            <p class="card-hint">Limit = the greater of <b>14 days</b> or <b>10% of rental nights</b>. Above it → treated as a home (expenses allocated by days and capped at rent). Rented fewer than 15 days while used as a home → <code>§280A(g)</code> excludes the rent.</p>
+          </article>
+      </div>
+    </section>
+
+    <section class="block" id="results" aria-labelledby="resultsTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="resultsTitle">Your 2027 numbers</h2>
+          <p id="resultsSub">Single property · tax year 2026 (filed in 2027) · updates as you type.</p>
+        </div>
+      </div>
+
+      <div class="banner good" id="testBanner" role="status" aria-live="polite"></div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="split">
+        <div class="panel" id="cashPanel">
+          <h3>Profit &amp; cash flow</h3>
+          <p class="p-sub">Cash in, cash out, and what the property returns on its all-in cost.</p>
+          <dl class="ledger" id="cashLedger"></dl>
+          <div class="flow-wrap">
+            <div class="flow-title">Where the money goes</div>
+            <div class="flow" id="flowBar" aria-hidden="true">
+              <div class="flow-seg fees" id="segFees"></div>
+              <div class="flow-seg turn" id="segTurn"></div>
+              <div class="flow-seg opex" id="segOpex"></div>
+              <div class="flow-seg int" id="segInt"></div>
+              <div class="flow-seg noi" id="segNoi"></div>
+            </div>
+            <div class="flow-legend" id="flowLegend"></div>
+          </div>
+        </div>
+
+        <div class="panel" id="taxPanel">
+          <h3>Schedule E (2025-revised)</h3>
+          <p class="p-sub">Rental income less operating expenses and depreciation — before passive-activity limits.</p>
+          <dl class="ledger" id="taxLedger"></dl>
+          <h4>Depreciation &amp; day allocation</h4>
+          <dl class="ledger" id="dayLedger"></dl>
+        </div>
+      </div>
+
+      <p class="note"><strong>How the maths works.</strong> Gross booking revenue = ADR × occupied nights + cleaning fee × stays (stays = nights ÷ average stay). Platform fees = gross × platform %. Turnover = (cleaning cost + supplies) × stays. <strong>NOI</strong> = gross − platform fees − turnover − property tax − insurance − utilities − repairs − software. <strong>Cap rate</strong> = NOI ÷ (purchase price + closing costs &amp; improvements). <strong>Net cash flow</strong> = NOI − mortgage interest − mortgage principal. Building basis = purchase price − land + closing costs &amp; improvements; <strong>27.5-year depreciation</strong> is straight-line with the mid-month convention (basis ÷ 27.5, or × (12 − month + 0.5) ÷ 12 when placed in service this year). FF&amp;E is 5-year property (Year 1 20% half-year, or 100% bonus for property placed after Jan 19, 2025). <strong>Schedule E line 21</strong> = rents − operating expenses (incl. interest &amp; taxes) − depreciation. Personal use over the greater of 14 days or 10% of rental nights makes the unit a home: expenses are allocated by rental days ÷ total use days and capped at rent in the order taxes &amp; interest → operating → depreciation; under 15 rental nights with home use, §280A(g) excludes the rent. Estimates only — not tax, financial or legal advice.</p>
+    </section>
+
+    <section id="pro" aria-labelledby="proTitle">
+      <div class="pro-card">
+        <div>
+          <span class="pro-kicker">Pro workbook · $24 → $18 · Excel + Google Sheets</span>
+          <h2 id="proTitle">US Short-Term Rental (Airbnb/VRBO) 2027 Tax &amp; Profit Workbook</h2>
+          <p>Running more than one property — or need the part the estimator leaves out? The 9-tab workbook does the whole portfolio: up to 5 listings, a 122-row stay ledger, the 2025-revised Schedule E, depreciation and the sale &amp; recapture simulator.</p>
+          <ul class="pro-tabs">
+            <li><span class="num">1</span><span><b>Dashboard</b> — gross revenue, occupancy, ADR, RevPAR, Schedule E net, 2026 depreciation, unrecaptured §1250 exposure</span></li>
+            <li><span class="num">2</span><span><b>Listings (up to 5)</b> — purchase price, land, closing costs, improvements, placed-in-service dates, FF&amp;E &amp; bonus</span></li>
+            <li><span class="num">3</span><span><b>Bookings ledger</b> — 122 rows: nights, gross, platform fee %, processing, payout, turnover cleaning, supplies, net profit &amp; margin</span></li>
+            <li><span class="num">4</span><span><b>Monthly P&amp;L</b> — by-listing grid + 12-month income statement + days-in-service matrix</span></li>
+            <li><span class="num">5</span><span><b>Schedule E (2025-revised)</b> — lines 5–19, 14-day / 10% home test, §280A(g), used-as-a-home expense cap in IRS order</span></li>
+            <li><span class="num">6</span><span><b>Depreciation, Sale &amp; Recapture</b> — 27.5-yr mid-month engine, 5-yr half-year or 100% bonus, Form 4797 §1250 / §1245 simulator</span></li>
+            <li><span class="num">7</span><span><b>1099-K &amp; Mileage</b> — $20,000 / 200-transaction test per platform, 60-row mileage log at 72.5¢ → 76¢</span></li>
+            <li><span class="num">✓</span><span><b>Ready to use</b> — worked 5-property sample, dropdowns, conditional formatting &amp; charts</span></li>
+          </ul>
+          <a class="pro-cta" id="proBuyBtn" href="https://cube941.gumroad.com/l/2027-short-term-rental-tax-profit-workbook/STR2027" target="_blank" rel="noopener">
+            Get the Workbook <small>— $24 → $18 launch price · instant download</small>
+          </a>
+          <p class="pro-fine">Launch offer: code <code>STR2027</code> is applied automatically — 25% off ($24 → $18). 30-day money-back guarantee.</p>
+        </div>
+        <div class="pro-side" aria-hidden="true">
+          <div class="pro-stat"><span>Properties</span><b>5 <em>listings</em></b></div>
+          <div class="pro-stat"><span>Workbook tabs</span><b>9 <em>+ hidden lists</em></b></div>
+          <div class="pro-stat"><span>Formulas checked</span><b>2,559 <em>0 errors</em></b></div>
+          <div class="pro-stat"><span>On sale</span><b>4797 <em>§1250 &amp; §1245</em></b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faqTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="faqTitle">STR tax &amp; profit FAQ</h2>
+          <p>What the numbers include — and what they leave out.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>How is net cash flow calculated?</summary>
+          <div class="faq-a">Gross booking revenue = nightly rate × occupied nights + cleaning fees × stays (stays = nights ÷ average stay length). Subtract platform fees, turnover cleaning &amp; supplies, property taxes, insurance, utilities, repairs, software/marketing and mortgage interest, then subtract mortgage principal paid. Mortgage principal is cash out but not deductible; depreciation is deductible but not cash.</div>
+        </details>
+        <details>
+          <summary>What is the cap rate in this calculator?</summary>
+          <div class="faq-a"><b>Cap rate = NOI ÷ all-in cost</b> (purchase price + closing costs &amp; improvements). NOI = gross booking revenue − platform fees − turnover cleaning &amp; supplies − operating costs excluding mortgage interest and principal. It is a pre-financing, pre-tax return measure — useful for comparing one short-term rental with another.</div>
+        </details>
+        <details>
+          <summary>How is the Schedule E taxable income estimated?</summary>
+          <div class="faq-a">Line 3 rents (gross booking revenue) minus operating expenses including mortgage interest and property taxes, minus depreciation. If the unit is not used as a home, all rental expenses are deducted in full. A rental loss may still be limited by the passive activity loss rules (e.g. the 7-day average stay test or real-estate-professional status) — this tool doesn't apply those limits.</div>
+        </details>
+        <details>
+          <summary>What is the 14-day / 10% rule for a short-term rental?</summary>
+          <div class="faq-a">You use a dwelling unit as a residence if your personal use exceeds the greater of <b>14 days</b> or <b>10% of the days you rented it at fair rent</b>. Over the limit, the unit is treated as a home: expenses are allocated by days (rental days ÷ total use days) and deductible only up to rental income, in order — taxes &amp; interest, operating costs, depreciation. The excess carries forward. At or under the limit, the unit is not treated as a home and rental expenses stay fully deductible.</div>
+        </details>
+        <details>
+          <summary>What if I rent my property for fewer than 15 days?</summary>
+          <div class="faq-a">If the unit is also used as a home (personal use above the 14-day / 10% limit) and rented for fewer than 15 days, IRC <code>§280A(g)</code> leaves the rent off Schedule E and no rental expenses are deductible. Mortgage interest and property taxes may still be deductible as itemized expenses.</div>
+        </details>
+        <details>
+          <summary>How is depreciation calculated?</summary>
+          <div class="faq-a">Residential rental building basis (purchase price − land + closing costs &amp; improvements) is depreciated straight-line over 27.5 years with the mid-month convention: a full year is basis ÷ 27.5; a property placed in service in month <i>m</i> gets basis ÷ 27.5 × (12 − <i>m</i> + 0.5) ÷ 12. Furniture &amp; equipment (5-year property) is 20% in Year 1 under the half-year convention, 32% in Year 2, 19.2% in Year 3, 11.52% in Years 4–5 and 5.76% in Year 6 — or 100% bonus depreciation for property placed in service after January 19, 2025 (OBBBA).</div>
+        </details>
+        <details>
+          <summary>Does this calculator include sale and depreciation recapture?</summary>
+          <div class="faq-a">No — the free calculator covers one operating year. Depreciation recapture on sale (unrecaptured §1250 gain taxed at up to 25%, §1245 recapture, Form 4797) is covered in the Pro workbook's <b>Sale &amp; Recapture</b> tab with a full 2026 sale simulator.</div>
+        </details>
+        <details>
+          <summary>Does it include the 1099-K or mileage tests?</summary>
+          <div class="faq-a">No. The Pro workbook reconciles each platform against the <b>$20,000 / 200-transaction</b> 1099-K threshold (payment-card payments are reported at any amount) and includes a 60-row mileage log using the 2026 rate of <b>72.5¢</b> per mile (Jan–Jun) and <b>76¢</b> (Jul–Dec).</div>
+        </details>
+        <details>
+          <summary>Is this tax or financial advice?</summary>
+          <div class="faq-a">No. It is an estimating tool built on common US federal rules for tax year 2026. State and local taxes, cost segregation studies, passive activity limitations and your own facts can change the result — confirm with a CPA or tax professional before filing.</div>
+        </details>
+        <details>
+          <summary>Is my data sent anywhere?</summary>
+          <div class="faq-a">No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself.</div>
+        </details>
+        <details>
+          <summary>Is there a spreadsheet version for my whole portfolio?</summary>
+          <div class="faq-a">Yes. The <a href="#pro">US Short-Term Rental (Airbnb/VRBO) 2027 Tax &amp; Profit Workbook</a> is a $24 Excel + Google Sheets workbook with 9 tabs for up to 5 listings: Dashboard, Listings, Bookings, Monthly P&amp;L, Operating Expenses, Schedule E, Depreciation, Sale &amp; Recapture, and 1099-K &amp; Mileage. Launch code <code>STR2027</code> takes 25% off ($18).</div>
+        </details>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div>© 2027 RentalLens · Free short-term rental (Airbnb / VRBO) profit, Schedule E &amp; depreciation calculator. Estimates only — not tax, financial or legal advice.</div>
+    <div>Private by design: no signup, no cookies, no tracking. <a href="#pro">Pro workbook — $24</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var DEFAULTS = {
+    adr:'265', nights:'200', stayLen:'5', cleanFee:'125',
+    platformPct:'14.5', cleanCost:'85', supplies:'22', interest:'16800',
+    propertyTax:'4200', insurance:'2400', utilities:'3800', repairs:'2200', software:'1500',
+    price:'420000', land:'70000', closing:'20000', placed:'prior', ffe:'24000', ffeMethod:'macrs1',
+    principal:'7600', personalDays:'0'
+  };
+  var KEYS = Object.keys(DEFAULTS);
+  var FFE_RATES = { macrs1:0.20, macrs2:0.32, macrs3:0.192, macrs45:0.1152, macrs6:0.0576, bonus:1, none:0 };
+  var state = {};
+  KEYS.forEach(function(k){ state[k] = DEFAULTS[k]; });
+  var toastTimer = null;
+
+  function $(sel, root){ return (root || document).querySelector(sel); }
+  function $all(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  function toNum(v){
+    if (typeof v === 'number') return isFinite(v) ? v : 0;
+    var n = parseFloat(String(v == null ? '' : v).replace(/[,$%\s]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  function clamp0(n){ return n < 0 ? 0 : n; }
+
+  function fmtMoney0(n){
+    if (n == null || !isFinite(n)) return '—';
+    var neg = n < 0;
+    var rounded = Math.round(Math.abs(n));
+    return (neg && rounded !== 0 ? '−' : '') + '$' + rounded.toLocaleString('en-US');
+  }
+  function fmtPct1(n){
+    if (n == null || !isFinite(n)) return '—';
+    return n.toFixed(1) + '%';
+  }
+  function fmtNum(n){
+    if (n == null || !isFinite(n)) return '—';
+    var r = Math.round(n * 10) / 10;
+    return (r % 1 === 0 ? r.toFixed(0) : r.toFixed(1));
+  }
+
+  function compute(){
+    var adr = clamp0(toNum(state.adr));
+    var nights = clamp0(toNum(state.nights));
+    var stayLen = clamp0(toNum(state.stayLen));
+    var cleanFee = clamp0(toNum(state.cleanFee));
+    var platformPct = clamp0(toNum(state.platformPct));
+    var cleanCost = clamp0(toNum(state.cleanCost));
+    var supplies = clamp0(toNum(state.supplies));
+    var interest = clamp0(toNum(state.interest));
+    var propertyTax = clamp0(toNum(state.propertyTax));
+    var insurance = clamp0(toNum(state.insurance));
+    var utilities = clamp0(toNum(state.utilities));
+    var repairs = clamp0(toNum(state.repairs));
+    var software = clamp0(toNum(state.software));
+    var price = clamp0(toNum(state.price));
+    var land = clamp0(toNum(state.land));
+    var closing = clamp0(toNum(state.closing));
+    var ffe = clamp0(toNum(state.ffe));
+    var principal = clamp0(toNum(state.principal));
+    var personal = clamp0(toNum(state.personalDays));
+
+    var stays = stayLen > 0 ? nights / stayLen : 0;
+    var nightsRev = adr * nights;
+    var cleanFees = cleanFee * stays;
+    var gross = nightsRev + cleanFees;
+    var platformFees = gross * platformPct / 100;
+    var turnover = (cleanCost + supplies) * stays;
+    var otherOpex = propertyTax + insurance + utilities + repairs + software;
+    var noi = gross - platformFees - turnover - otherOpex;
+    var allIn = price + closing;
+    var capRate = allIn > 0 ? noi / allIn * 100 : 0;
+    var cashBeforeDebt = noi - interest;
+    var netCash = cashBeforeDebt - principal;
+    var occupancy = nights / 365 * 100;
+    var revpar = adr * nights / 365;
+
+    // Depreciation
+    var basis = Math.max(0, price - land + closing);
+    var bDep = 0;
+    if (state.placed === 'prior') {
+      bDep = basis / 27.5;
+    } else {
+      var m = parseInt(state.placed, 10);
+      if (m >= 1 && m <= 12) bDep = basis / 27.5 * ((12 - m + 0.5) / 12);
+    }
+    var ffeRate = FFE_RATES[state.ffeMethod] || 0;
+    var ffeDep = ffe * ffeRate;
+    var depRaw = bDep + ffeDep;
+
+    // Personal-use / §280A test
+    var rentalDays = nights;
+    var totalDays = rentalDays + personal;
+    var dayAlloc = totalDays > 0 ? rentalDays / totalDays : 1;
+    var limit = Math.max(14, 0.10 * rentalDays);
+    var usedAsHome = personal > limit + 1e-9;
+    var excluded = usedAsHome && rentalDays < 15;
+
+    var opRaw = platformFees + turnover + otherOpex - propertyTax;  // operating expenses excl. interest & taxes
+    var itRaw = interest + propertyTax;               // taxes & interest first in the §280A order
+    var rents = excluded ? 0 : gross;
+    var factor = usedAsHome ? dayAlloc : 1;
+    var aIT = itRaw * factor, aOp = opRaw * factor, aDep = depRaw * factor;
+    var allowIT, allowOp, allowDep;
+    if (excluded){
+      allowIT = 0; allowOp = 0; allowDep = 0;
+    } else if (usedAsHome){
+      allowIT = Math.min(aIT, rents);
+      allowOp = Math.min(aOp, Math.max(0, rents - allowIT));
+      allowDep = Math.min(aDep, Math.max(0, rents - allowIT - allowOp));
+    } else {
+      allowIT = aIT; allowOp = aOp; allowDep = aDep;
+    }
+    var totalExp = allowIT + allowOp + allowDep;
+    var taxable = rents - totalExp;
+    var allocatedTotal = aIT + aOp + aDep;
+    var disallowed = excluded ? 0 : Math.max(0, allocatedTotal - totalExp);
+    var allowedRatio = allocatedTotal > 0 ? totalExp / allocatedTotal : 0;
+    var bDepAllowed = excluded ? 0 : bDep * factor;
+    var ffeDepAllowed = excluded ? 0 : ffeDep * factor;
+
+    return {
+      adr:adr, nights:nights, stayLen:stayLen, cleanFee:cleanFee, stays:stays,
+      nightsRev:nightsRev, cleanFees:cleanFees, gross:gross, platformPct:platformPct,
+      platformFees:platformFees, cleanCost:cleanCost, supplies:supplies, turnover:turnover,
+      propertyTax:propertyTax, insurance:insurance, utilities:utilities, repairs:repairs, software:software,
+      otherOpex:otherOpex, interest:interest, principal:principal, noi:noi, allIn:allIn, capRate:capRate,
+      cashBeforeDebt:cashBeforeDebt, netCash:netCash, occupancy:occupancy, revpar:revpar,
+      price:price, land:land, closing:closing, basis:basis, bDep:bDep, ffe:ffe, ffeDep:ffeDep,
+      depRaw:depRaw, rentalDays:rentalDays, personal:personal, totalDays:totalDays, dayAlloc:dayAlloc,
+      limit:limit, usedAsHome:usedAsHome, excluded:excluded, rents:rents, itRaw:itRaw, opRaw:opRaw,
+      allowIT:allowIT, allowOp:allowOp, allowDep:allowDep, totalExp:totalExp, taxable:taxable,
+      allocatedTotal:allocatedTotal, disallowed:disallowed, allowedRatio:allowedRatio,
+      bDepAllowed:bDepAllowed, ffeDepAllowed:ffeDepAllowed
+    };
+  }
+
+  function row(label, sub, value, cls){
+    return '<div class="l-row' + (cls ? ' ' + cls : '') + '"><dt>' + label + (sub ? '<span class="l-sub">' + sub + '</span>' : '') + '</dt><dd>' + value + '</dd></div>';
+  }
+
+  function renderBanner(r){
+    var el = $('#testBanner');
+    if (r.excluded){
+      el.className = 'banner bad';
+      el.innerHTML = '<span class="bn-ico" aria-hidden="true">✕</span><span><b>§280A(g) — rent excluded.</b> You rented ' + fmtNum(r.rentalDays) + ' nights and used the unit personally ' + fmtNum(r.personal) + ' days. With fewer than 15 rental nights and home use above the limit, the ' + fmtMoney0(r.gross) + ' of rent stays off Schedule E and no rental expenses are deductible (mortgage interest &amp; property taxes may still be itemized).</span>';
+    } else if (r.usedAsHome){
+      el.className = 'banner warn';
+      var extra = r.disallowed > 0.5
+        ? ' Allocated expenses of ' + fmtMoney0(r.allocatedTotal) + ' exceed the rent: ' + fmtMoney0(r.disallowed) + ' is disallowed this year and carries forward.'
+        : ' Allocated expenses of ' + fmtMoney0(r.allocatedTotal) + ' are fully covered by the rent.';
+      el.innerHTML = '<span class="bn-ico" aria-hidden="true">⚠</span><span><b>Used as a home.</b> Your ' + fmtNum(r.personal) + ' personal-use days exceed the limit of ' + fmtNum(r.limit) + ' days (greater of 14 days or 10% of ' + fmtNum(r.rentalDays) + ' rental nights). Expenses are allocated to ' + fmtPct1(r.dayAlloc * 100) + ' of days and capped at rental income.' + extra + '</span>';
+    } else {
+      el.className = 'banner good';
+      el.innerHTML = '<span class="bn-ico" aria-hidden="true">✓</span><span><b>Not used as a home.</b> Personal use is ' + fmtNum(r.personal) + ' of your ' + fmtNum(r.limit) + '-day limit (greater of 14 days or 10% of ' + fmtNum(r.rentalDays) + ' rental nights). All rental expenses stay fully deductible on Schedule E.</span>';
+    }
+  }
+
+  function renderKpis(r){
+    var html = '';
+    html += '<div class="kpi-card"><div class="kpi-label">Net cash flow</div><div class="kpi-value' + (r.netCash < 0 ? ' neg' : '') + '" id="kpiNetCash">' + fmtMoney0(r.netCash) + '</div><div class="kpi-sub">pre-tax · after ' + fmtMoney0(r.principal) + ' principal</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Cap rate</div><div class="kpi-value' + (r.capRate < 0 ? ' neg' : '') + '" id="kpiCap">' + fmtPct1(r.capRate) + '</div><div class="kpi-sub">NOI ' + fmtMoney0(r.noi) + ' ÷ all-in cost ' + fmtMoney0(r.allIn) + '</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Est. taxable income</div><div class="kpi-value' + (r.taxable < 0 ? ' neg' : '') + '" id="kpiTaxable">' + fmtMoney0(r.taxable) + '</div><div class="kpi-sub">Schedule E line 21 · after ' + fmtMoney0(r.allowDep) + ' depreciation</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Depreciation this year</div><div class="kpi-value" id="kpiDep">' + fmtMoney0(r.allowDep) + '</div><div class="kpi-sub">building ' + fmtMoney0(r.bDepAllowed) + ' + FF&amp;E ' + fmtMoney0(r.ffeDepAllowed) + '</div></div>';
+    $('#kpiGrid').innerHTML = html;
+  }
+
+  function renderCash(r){
+    var h = '';
+    h += row('Gross booking revenue', fmtNum(r.nights) + ' nights × ' + fmtMoney0(r.adr) + ' + ' + fmtNum(r.stays) + ' stays × ' + fmtMoney0(r.cleanFee), fmtMoney0(r.gross), 'hero-row');
+    h += row('Nights revenue', fmtNum(r.nights) + ' nights × ' + fmtMoney0(r.adr) + ' ADR', fmtMoney0(r.nightsRev), 'sub-row');
+    h += row('Cleaning fees charged', fmtNum(r.stays) + ' stays × ' + fmtMoney0(r.cleanFee), fmtMoney0(r.cleanFees), 'sub-row');
+    h += row('Platform fees', fmtPct1(r.platformPct) + ' of gross revenue', '−' + fmtMoney0(r.platformFees));
+    h += row('Turnover cleaning &amp; supplies', '(' + fmtMoney0(r.cleanCost) + ' + ' + fmtMoney0(r.supplies) + ') × ' + fmtNum(r.stays) + ' stays', '−' + fmtMoney0(r.turnover));
+    h += row('Property taxes', '', '−' + fmtMoney0(r.propertyTax));
+    h += row('Insurance', '', '−' + fmtMoney0(r.insurance));
+    h += row('Utilities &amp; internet', '', '−' + fmtMoney0(r.utilities));
+    h += row('Repairs &amp; maintenance', '', '−' + fmtMoney0(r.repairs));
+    h += row('Software, marketing &amp; misc', '', '−' + fmtMoney0(r.software));
+    h += row('Mortgage interest', '', '−' + fmtMoney0(r.interest));
+    h += row('Net operating income (NOI)', 'before mortgage interest · cap rate ' + fmtPct1(r.capRate), fmtMoney0(r.noi), 'total');
+    h += row('Mortgage principal paid', 'cash out · not deductible', '−' + fmtMoney0(r.principal));
+    h += row('Net cash flow (pre-tax)', 'NOI − interest − principal', fmtMoney0(r.netCash), 'hero-row' + (r.netCash < 0 ? ' neg' : ''));
+    $('#cashLedger').innerHTML = h;
+
+    // Flow bar
+    var segs = [
+      ['fees', r.platformFees, 'Platform fees'],
+      ['turn', r.turnover, 'Cleaning & supplies'],
+      ['opex', r.otherOpex, 'Other operating costs'],
+      ['int', r.interest, 'Mortgage interest'],
+      ['noi', Math.max(0, r.noi), 'NOI left for the owner']
+    ];
+    var positiveNoi = r.noi > 0 ? r.noi : 0;
+    var base = r.platformFees + r.turnover + r.otherOpex + r.interest + positiveNoi;
+    if (base <= 0) base = 1;
+    var segEl = { fees:'#segFees', turn:'#segTurn', opex:'#segOpex', int:'#segInt', noi:'#segNoi' };
+    segs.forEach(function(s){
+      var w = Math.max(0, Math.min(100, s[1] / base * 100));
+      $(segEl[s[0]]).style.width = w.toFixed(1) + '%';
+    });
+    var lg = '';
+    segs.forEach(function(s){
+      var pct = r.gross > 0 ? (s[1] / r.gross * 100) : 0;
+      lg += '<div class="fl-item"><span class="dot ' + s[0] + '"></span>' + s[2] + '<b>' + fmtMoney0(s[1]) + '</b><span class="pct">' + fmtPct1(pct) + '</span></div>';
+    });
+    $('#flowLegend').innerHTML = lg;
+  }
+
+  function renderTax(r){
+    var h = '';
+    h += row('Line 3 — Rents received', r.excluded ? '§280A(g): excluded' : 'gross booking revenue incl. cleaning fees', fmtMoney0(r.rents));
+    h += row('Operating expenses', 'incl. platform fees, turnover, taxes &amp; interest', '−' + fmtMoney0(r.allowIT + r.allowOp));
+    h += row('Line 18 — Depreciation', r.usedAsHome && !r.excluded ? 'allocated ' + fmtPct1(r.dayAlloc * 100) + ' · capped at rent' : 'building + FF&amp;E', '−' + fmtMoney0(r.allowDep));
+    h += row('Line 20 — Total expenses', '', '−' + fmtMoney0(r.totalExp));
+    h += row('Line 21 — Taxable rental income', r.usedAsHome ? 'passive-activity limits apply' : 'loss may be limited if passive', fmtMoney0(r.taxable), 'hero-row' + (r.taxable < 0 ? ' neg' : ''));
+    $('#taxLedger').innerHTML = h;
+
+    var d = '';
+    d += row('Building basis', fmtMoney0(r.price) + ' − land ' + fmtMoney0(r.land) + ' + closing ' + fmtMoney0(r.closing), fmtMoney0(r.basis));
+    d += row('27.5-yr building depreciation', state.placed === 'prior' ? 'full year · straight line · mid-month' : 'mid-month · placed in service this year', fmtMoney0(r.bDep));
+    d += row('5-yr FF&amp;E depreciation', fmtMoney0(r.ffe) + ' × ' + fmtPct1((FFE_RATES[state.ffeMethod] || 0) * 100), fmtMoney0(r.ffeDep));
+    d += row('Total depreciation (before allocation)', '', fmtMoney0(r.depRaw), 'total');
+    d += row('Rental nights', '', fmtNum(r.rentalDays));
+    d += row('Personal-use days', 'limit ' + fmtNum(r.limit) + ' days = max(14, 10% × ' + fmtNum(r.rentalDays) + ')', fmtNum(r.personal));
+    d += row('Day allocation ratio', 'rental days ÷ total use days', fmtPct1(r.dayAlloc * 100));
+    d += row('Home test result', '', r.excluded ? '§280A(g) excluded' : (r.usedAsHome ? 'Used as a home' : 'Not a home'), r.usedAsHome ? 'neg' : 'pos');
+    if (r.usedAsHome && !r.excluded){
+      d += row('Allocated expenses (all)', 'taxes &amp; interest → operating → depreciation', fmtMoney0(r.allocatedTotal));
+      d += row('Allowed (capped at rent)', '', fmtMoney0(r.totalExp));
+      d += row('Disallowed — carries forward', '', fmtMoney0(r.disallowed), r.disallowed > 0.5 ? 'neg' : '');
+    }
+    d += row('Monthly averages', 'occupancy ' + fmtPct1(r.occupancy) + ' · RevPAR ' + fmtMoney0(r.revpar) + ' · ' + fmtNum(r.stays) + ' stays', fmtMoney0(r.netCash / 12) + ' / mo');
+    $('#dayLedger').innerHTML = d;
+
+    $('#resultsSub').textContent = 'Single property · tax year 2026 (filed in 2027) · occupancy ' + fmtPct1(r.occupancy) + ' · RevPAR ' + fmtMoney0(r.revpar) + ' · ' + fmtNum(r.stays) + ' stays (' + fmtNum(r.stayLen) + '-night average).';
+  }
+
+  function renderTestBox(r){
+    var box = $('#testBox');
+    box.className = 'test-box' + (r.excluded ? ' bad' : (r.usedAsHome ? ' warn' : ''));
+    $('#tbPill').textContent = r.excluded ? '§280A(g) excluded' : (r.usedAsHome ? 'Used as a home' : 'Not a home');
+    $('#tbLimit').textContent = fmtNum(r.limit) + '-day limit';
+    $('#tbBig').textContent = 'Personal use ' + fmtNum(r.personal) + ' of ' + fmtNum(r.limit) + ' days';
+    $('#tbSub').textContent = r.excluded
+      ? 'Fewer than 15 rental nights with home use — rent stays off Schedule E and no rental expenses are deductible.'
+      : (r.usedAsHome
+        ? 'Over the limit — expenses allocated to ' + fmtPct1(r.dayAlloc * 100) + ' of days and capped at rent.'
+        : 'Within the limit — all rental expenses stay fully deductible.');
+    $('#tbRental').textContent = fmtNum(r.rentalDays);
+    $('#tbAlloc').textContent = fmtPct1(r.dayAlloc * 100);
+  }
+
+  function render(){
+    var r = compute();
+    renderTestBox(r);
+    renderBanner(r);
+    renderKpis(r);
+    renderCash(r);
+    renderTax(r);
+  }
+
+  // ---- inputs ----
+  function syncInputsFromState(){
+    KEYS.forEach(function(k){
+      var el = document.querySelector('[data-key="' + k + '"]');
+      if (el) el.value = state[k];
+    });
+  }
+
+  document.addEventListener('input', function(e){
+    var t = e.target;
+    var key = t && t.getAttribute ? t.getAttribute('data-key') : null;
+    if (!key || !(key in DEFAULTS)) return;
+    state[key] = t.value;
+    render();
+  });
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    var key = t && t.getAttribute ? t.getAttribute('data-key') : null;
+    if (!key || !(key in DEFAULTS)) return;
+    state[key] = t.value;
+    render();
+  });
+
+  $('#resetBtn').addEventListener('click', function(){
+    KEYS.forEach(function(k){ state[k] = DEFAULTS[k]; });
+    syncInputsFromState();
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    render();
+    showToast('Reset to the sample cabin');
+  });
+
+  function encodeState(){
+    var payload = {};
+    KEYS.forEach(function(k){ payload[k] = state[k]; });
+    return btoa(unescape(encodeURIComponent(JSON.stringify(payload)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decodeState(s){
+    try {
+      var b64 = s.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      var payload = JSON.parse(decodeURIComponent(escape(atob(b64))));
+      if (!payload || typeof payload !== 'object') return false;
+      KEYS.forEach(function(k){
+        if (payload[k] !== undefined && payload[k] !== null) state[k] = String(payload[k]);
+      });
+      return true;
+    } catch (err){ return false; }
+  }
+
+  $('#shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname + location.search + '#s=' + encodeState();
+    var done = function(){ showToast('Share link copied to clipboard'); };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ window.prompt('Copy this link:', url); });
+    } else {
+      window.prompt('Copy this link:', url);
+    }
+    try { history.replaceState(null, '', '#s=' + encodeState()); } catch (err){}
+  });
+
+  function showToast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  // ---- theme ----
+  var themeBtn = $('#themeBtn');
+  function resolvedTheme(){
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t === 'light' || t === 'dark') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function applyStoredTheme(){
+    var saved = null;
+    try { saved = localStorage.getItem('rentallens-theme'); } catch (err){}
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : 'auto');
+    themeBtn.textContent = resolvedTheme() === 'dark' ? '☀' : '◐';
+  }
+  themeBtn.addEventListener('click', function(){
+    var next = resolvedTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('rentallens-theme', next); } catch (err){}
+    themeBtn.textContent = next === 'dark' ? '☀' : '◐';
+  });
+
+  // ---- init ----
+  var hash = location.hash || '';
+  if (hash.indexOf('#s=') === 0) decodeState(hash.slice(3));
+  applyStoredTheme();
+  syncInputsFromState();
+  render();
+})();
+</script>
+</body>
+</html>

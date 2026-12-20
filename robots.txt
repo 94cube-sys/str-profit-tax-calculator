@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://94cube-sys.github.io/str-profit-tax-calculator/sitemap.xml
